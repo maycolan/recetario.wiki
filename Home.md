@@ -1,5 +1,5 @@
 ## Proyecto Recetario 
-###Integrantes 
+### Integrantes 
 |Nombre                  |Correo                        | 
 |------------------------|------------------------------|
 |Maycol Avendaño         | m.avendanon@uniandes.edu.co  |  
